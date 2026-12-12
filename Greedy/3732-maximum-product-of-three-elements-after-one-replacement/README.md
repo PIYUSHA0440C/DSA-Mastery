@@ -38,7 +38,7 @@ Convert each element to `long` before applying `Math.abs()` to handle negative v
 
 ## Java Solution
 
-```
+```java id="m7x2qp"
 class Solution {
     public long maxProduct(int[] nums) {
         long max = 0;

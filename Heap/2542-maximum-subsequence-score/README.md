@@ -38,7 +38,7 @@ For each position, we need the maximum possible sum of exactly `k` corresponding
 
 ## Java Solution
 
-\```java
+```java
 class Solution {
     public long maxScore(int[] nums1, int[] nums2, int k) {
         int n = nums1.length;
@@ -72,7 +72,7 @@ class Solution {
         return maxScore;
     }
 }
-\```
+```
 
 ## Key Takeaway
 
